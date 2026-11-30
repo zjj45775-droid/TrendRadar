@@ -1,12 +1,35 @@
 {
-  "generated_at": "2026-11-30T03:46:00.392967+08:00",
-  "total_titles_processed": 314,
+  "generated_at": "2026-11-30T09:45:15.635817+08:00",
+  "total_titles_processed": 519,
   "failed_sources": [],
   "trends": [
     {
       "keyword_group": "AI 人工智能 ChatGPT DeepSeek 大模型 AIGC 文生图 文生视频 视频生成 可灵 即梦 Sora",
-      "match_count": 16,
+      "match_count": 26,
       "titles": [
+        {
+          "title": "AI泡沫若拿“1998年剧本”：AI债先崩，AI股还有很大下跌空间？",
+          "url": "https://wallstreetcn.com/articles/3786925",
+          "source": "华尔街见闻",
+          "ranks": [
+            4
+          ],
+          "is_new": false,
+          "appearance_count": 4,
+          "time_info": "[03时45分 ~ 09时45分]"
+        },
+        {
+          "title": "灭霸AI二创带火富兰克林娃娃吧",
+          "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28370554&amp;topic_name=%E7%81%AD%E9%9C%B8AI%E4%BA%8C%E5%88%9B%E5%B8%A6%E7%81%AB%E5%AF%8C%E5%85%B0%E5%85%8B%E6%9E%97%E5%A8%83%E5%A8%83%E5%90%A7",
+          "source": "贴吧",
+          "ranks": [
+            4,
+            5
+          ],
+          "is_new": false,
+          "appearance_count": 4,
+          "time_info": "[03时45分 ~ 09时45分]"
+        },
         {
           "title": "爆仓后依旧是焦点！“AI股神”第五封投资者信：超级智能将在2028年到来，明年AI收入破万亿美元，押注Anthropic、存储、现货算力",
           "url": "https://wallstreetcn.com/articles/3786923",
@@ -19,15 +42,15 @@
           "time_info": "[03时45分 ~ 03时46分]"
         },
         {
-          "title": "陶哲轩对AI证明数学最新表态",
-          "url": "https://search.bilibili.com/all?keyword=%E9%99%B6%E5%93%B2%E8%BD%A9%E5%AF%B9AI%E8%AF%81%E6%98%8E%E6%95%B0%E5%AD%A6%E6%9C%80%E6%96%B0%E8%A1%A8%E6%80%81",
-          "source": "bilibili 热搜",
+          "title": "左右AI交易！国会听证会和英伟达GTC大会在“同一天”，黄仁勋本周如何亮相？",
+          "url": "https://wallstreetcn.com/articles/3786924",
+          "source": "华尔街见闻",
           "ranks": [
             1
           ],
           "is_new": false,
           "appearance_count": 2,
-          "time_info": "[03时45分 ~ 03时46分]"
+          "time_info": "[09时44分 ~ 09时45分]"
         },
         {
           "title": "左右AI交易！国会听证会和英伟达GTC大会在“同一天”，黄仁勋下周如何亮相？",
@@ -41,26 +64,39 @@
           "time_info": "[03时45分 ~ 03时46分]"
         },
         {
-          "title": "AI泡沫若拿“1998年剧本”：AI债先崩，AI股还有很大下跌空间？",
-          "url": "https://wallstreetcn.com/articles/3786925",
-          "source": "华尔街见闻",
+          "title": "陶哲轩对AI证明数学最新表态",
+          "url": "https://search.bilibili.com/all?keyword=%E9%99%B6%E5%93%B2%E8%BD%A9%E5%AF%B9AI%E8%AF%81%E6%98%8E%E6%95%B0%E5%AD%A6%E6%9C%80%E6%96%B0%E8%A1%A8%E6%80%81",
+          "source": "bilibili 热搜",
           "ranks": [
-            4
+            1,
+            8
           ],
           "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[03时45分 ~ 03时46分]"
+          "appearance_count": 4,
+          "time_info": "[03时45分 ~ 09时45分]"
         },
         {
-          "title": "灭霸AI二创带火富兰克林娃娃吧",
-          "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28370554&amp;topic_name=%E7%81%AD%E9%9C%B8AI%E4%BA%8C%E5%88%9B%E5%B8%A6%E7%81%AB%E5%AF%8C%E5%85%B0%E5%85%8B%E6%9E%97%E5%A8%83%E5%A8%83%E5%90%A7",
-          "source": "贴吧",
+          "title": "中国制造如何应对AI转型浪潮",
+          "url": "https://search.bilibili.com/all?keyword=%E4%B8%AD%E5%9B%BD%E5%88%B6%E9%80%A0%E5%A6%82%E4%BD%95%E5%BA%94%E5%AF%B9AI%E8%BD%AC%E5%9E%8B%E6%B5%AA%E6%BD%AE",
+          "source": "bilibili 热搜",
           "ranks": [
-            4
+            3
           ],
           "is_new": false,
           "appearance_count": 2,
-          "time_info": "[03时45分 ~ 03时46分]"
+          "time_info": "[09时44分 ~ 09时45分]"
+        },
+        {
+          "title": "AI或已攻破密码学核心难题，专家警告全球金融与政府加密体系或面临冲击",
+          "url": "https://m.thepaper.cn/newsDetail_forward_34588503",
+          "source": "澎湃新闻",
+          "ranks": [
+            13,
+            1
+          ],
+          "is_new": false,
+          "appearance_count": 4,
+          "time_info": "[03时45分 ~ 09时45分]"
         },
         {
           "title": "AI 解决了黎曼猜想，为什么室温超导还没被 AI 解决？",
@@ -74,26 +110,27 @@
           "time_info": "[03时45分 ~ 03时46分]"
         },
         {
-          "title": "韩国连曝考试AI作弊事件",
-          "url": "https://search.bilibili.com/all?keyword=%E9%9F%A9%E5%9B%BD%E8%BF%9E%E6%9B%9D%E8%80%83%E8%AF%95AI%E4%BD%9C%E5%BC%8A%E4%BA%8B%E4%BB%B6",
-          "source": "bilibili 热搜",
+          "title": "怎么看搜狐张朝阳再表示「有点庆幸搜狐没做大模型，这个钱是烧不完的」？对搜狐而言不入局大模型是好选择吗？",
+          "url": "https://www.zhihu.com/question/2110361214081618275",
+          "source": "知乎",
           "ranks": [
-            5
+            4
           ],
           "is_new": false,
           "appearance_count": 2,
-          "time_info": "[03时45分 ~ 03时46分]"
+          "time_info": "[09时44分 ~ 09时45分]"
         },
         {
           "title": "吧友被DeepSeek封禁100年",
           "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28370551&amp;topic_name=%E5%90%A7%E5%8F%8B%E8%A2%ABDeepSeek%E5%B0%81%E7%A6%81100%E5%B9%B4",
           "source": "贴吧",
           "ranks": [
-            5
+            5,
+            8
           ],
           "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[03时45分 ~ 03时46分]"
+          "appearance_count": 4,
+          "time_info": "[03时45分 ~ 09时45分]"
         },
         {
           "title": "美国常春藤名校达特茅斯暂停数学博士招生，是 AI 发展让纯数学失去研究价值了吗？",
@@ -107,6 +144,65 @@
           "time_info": "[03时45分 ~ 03时46分]"
         },
         {
+          "title": "韩国连曝考试AI作弊事件",
+          "url": "https://search.bilibili.com/all?keyword=%E9%9F%A9%E5%9B%BD%E8%BF%9E%E6%9B%9D%E8%80%83%E8%AF%95AI%E4%BD%9C%E5%BC%8A%E4%BA%8B%E4%BB%B6",
+          "source": "bilibili 热搜",
+          "ranks": [
+            5,
+            10
+          ],
+          "is_new": false,
+          "appearance_count": 4,
+          "time_info": "[03时45分 ~ 09时45分]"
+        },
+        {
+          "title": "张朝阳：庆幸搜狐没做大模型",
+          "url": "https://www.cls.cn/detail/2547365",
+          "source": "财联社热门",
+          "ranks": [
+            13,
+            7
+          ],
+          "is_new": false,
+          "appearance_count": 4,
+          "time_info": "[03时45分 ~ 09时45分]"
+        },
+        {
+          "title": "【早报】苏州光通信产业基地二期启动，总投资150亿元；OpenAI起诉苹果窃密",
+          "url": "https://www.cls.cn/detail/2547321",
+          "source": "财联社热门",
+          "ranks": [
+            9,
+            10
+          ],
+          "is_new": false,
+          "appearance_count": 4,
+          "time_info": "[03时45分 ~ 09时45分]"
+        },
+        {
+          "title": "吧友反问AI是否懂人味",
+          "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28370365&amp;topic_name=%E5%90%A7%E5%8F%8B%E5%8F%8D%E9%97%AEAI%E6%98%AF%E5%90%A6%E6%87%82%E4%BA%BA%E5%91%B3",
+          "source": "贴吧",
+          "ranks": [
+            21,
+            24
+          ],
+          "is_new": false,
+          "appearance_count": 4,
+          "time_info": "[03时45分 ~ 09时45分]"
+        },
+        {
+          "title": "AI为何要死磕数学难题",
+          "url": "https://search.bilibili.com/all?keyword=AI%E4%B8%BA%E4%BD%95%E8%A6%81%E6%AD%BB%E7%A3%95%E6%95%B0%E5%AD%A6%E9%9A%BE%E9%A2%98",
+          "source": "bilibili 热搜",
+          "ranks": [
+            6
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[09时44分 ~ 09时45分]"
+        },
+        {
           "title": "下周重磅日程：美非农、黄仁勋听证会、特斯拉股东大会、亚马逊与英伟达AI大会",
           "url": "https://wallstreetcn.com/articles/3786937",
           "source": "华尔街见闻",
@@ -118,37 +214,37 @@
           "time_info": "[03时45分 ~ 03时46分]"
         },
         {
-          "title": "【早报】苏州光通信产业基地二期启动，总投资150亿元；OpenAI起诉苹果窃密",
-          "url": "https://www.cls.cn/detail/2547321",
-          "source": "财联社热门",
+          "title": "本周重磅日程：美非农、黄仁勋听证会、特斯拉股东大会、亚马逊与英伟达AI大会",
+          "url": "https://wallstreetcn.com/articles/3786937",
+          "source": "华尔街见闻",
           "ranks": [
-            9
+            7
           ],
           "is_new": false,
           "appearance_count": 2,
-          "time_info": "[03时45分 ~ 03时46分]"
+          "time_info": "[09时44分 ~ 09时45分]"
         },
         {
-          "title": "AI或已攻破密码学核心难题，专家警告全球金融与政府加密体系或面临冲击",
-          "url": "https://m.thepaper.cn/newsDetail_forward_34588503",
+          "title": "“AI股神”投资信引爆硅谷，马斯克：狂妄自大浪费就太可惜了",
+          "url": "https://wallstreetcn.com/articles/3786947",
+          "source": "华尔街见闻",
+          "ranks": [
+            8
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[09时44分 ~ 09时45分]"
+        },
+        {
+          "title": "韩国警方调查已故“满分学霸”涉嫌AI作弊案",
+          "url": "https://m.thepaper.cn/newsDetail_forward_34589352",
           "source": "澎湃新闻",
           "ranks": [
-            13
+            16
           ],
           "is_new": false,
           "appearance_count": 2,
-          "time_info": "[03时45分 ~ 03时46分]"
-        },
-        {
-          "title": "张朝阳：庆幸搜狐没做大模型",
-          "url": "https://www.cls.cn/detail/2547365",
-          "source": "财联社热门",
-          "ranks": [
-            13
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[03时45分 ~ 03时46分]"
+          "time_info": "[09时44分 ~ 09时45分]"
         },
         {
           "title": "AI大模型算法对抗大赛",
@@ -173,21 +269,43 @@
           "time_info": "[03时45分 ~ 03时46分]"
         },
         {
-          "title": "吧友反问AI是否懂人味",
-          "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28370365&amp;topic_name=%E5%90%A7%E5%8F%8B%E5%8F%8D%E9%97%AEAI%E6%98%AF%E5%90%A6%E6%87%82%E4%BA%BA%E5%91%B3",
-          "source": "贴吧",
+          "title": "日本央行行长植田和男：通胀预期可能因各类冲击而变得不稳定，从而导致核心通胀率偏离2%。 经济有望受到人工智能相关需求增长以及政府各项举措等因素的支撑。 劳资双方似乎都有强烈意愿在明年的年度薪资谈判中提高薪酬。",
+          "url": "https://wallstreetcn.com/livenews/3207539",
+          "source": "华尔街见闻-快讯",
           "ranks": [
-            21
+            16
           ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[03时45分 ~ 03时46分]"
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "09时45分"
+        },
+        {
+          "title": "日本央行行长植田和男：必须特别关注中东局势发展、人工智能相关需求的扩张以及外汇市场动态带来的影响。 必须关注人工智能相关企业在投资与融资方面的盈利能力。",
+          "url": "https://wallstreetcn.com/livenews/3207535",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            19
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "09时45分"
+        },
+        {
+          "title": "算力降价可能刺激新一轮AI需求，2024年案例重现？",
+          "url": "https://flash.jin10.com/detail/20261130092409312800",
+          "source": "金十数据",
+          "ranks": [
+            28
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "09时45分"
         }
       ]
     },
     {
       "keyword_group": "抖音 快手 小红书 视频号",
-      "match_count": 1,
+      "match_count": 2,
       "titles": [
         {
           "title": "你是从什么开始卸载抖音的？",
@@ -199,13 +317,63 @@
           "is_new": false,
           "appearance_count": 2,
           "time_info": "[03时45分 ~ 03时46分]"
+        },
+        {
+          "title": "大叔谎称在跑车实际刷抖音",
+          "url": "https://s.weibo.com/weibo?q=%E5%A4%A7%E5%8F%94%E8%B0%8E%E7%A7%B0%E5%9C%A8%E8%B7%91%E8%BD%A6%E5%AE%9E%E9%99%85%E5%88%B7%E6%8A%96%E9%9F%B3&t=31&band_rank=14&Refer=top",
+          "source": "微博",
+          "ranks": [
+            14
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[09时44分 ~ 09时45分]"
+        }
+      ]
+    },
+    {
+      "keyword_group": "黄金 珠宝 珍珠 首饰",
+      "match_count": 2,
+      "titles": [
+        {
+          "title": "黄金涨破3700美元大关",
+          "url": "https://s.weibo.com/weibo?q=%23%E9%BB%84%E9%87%91%E6%B6%A8%E7%A0%B43700%E7%BE%8E%E5%85%83%E5%A4%A7%E5%85%B3%23&t=31&band_rank=6&Refer=top",
+          "source": "微博",
+          "ranks": [
+            6
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[09时44分 ~ 09时45分]"
+        },
+        {
+          "title": "华侨银行：黄金反弹之路或仍将波动",
+          "url": "https://flash.jin10.com/detail/20261130092631058800",
+          "source": "金十数据",
+          "ranks": [
+            26
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "09时45分"
         }
       ]
     },
     {
       "keyword_group": "财税 税务 增值税 个税 汇算清缴 税收优惠",
-      "match_count": 1,
+      "match_count": 2,
       "titles": [
+        {
+          "title": "明起个税专项附加扣除开始确认",
+          "url": "https://www.baidu.com/s?wd=%E6%98%8E%E8%B5%B7%E4%B8%AA%E7%A8%8E%E4%B8%93%E9%A1%B9%E9%99%84%E5%8A%A0%E6%89%A3%E9%99%A4%E5%BC%80%E5%A7%8B%E7%A1%AE%E8%AE%A4",
+          "source": "百度热搜",
+          "ranks": [
+            21
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[09时44分 ~ 09时45分]"
+        },
         {
           "title": "印度孟买高等法院（Bombay High Court）定于下周一就税务当局是否有权审查大众汽车过去12年的进口记录作出裁决，这将是该起争议中的首个重大司法决定。（路透）",
           "url": "https://wallstreetcn.com/livenews/3207441",
@@ -213,7 +381,7 @@
           "ranks": [
             13
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "03时46分"
         }
