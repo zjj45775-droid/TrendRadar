@@ -1,29 +1,30 @@
 {
-  "generated_at": "2026-12-01T07:52:20.566825+08:00",
-  "total_titles_processed": 314,
+  "generated_at": "2026-12-01T21:17:59.110037+08:00",
+  "total_titles_processed": 589,
   "failed_sources": [],
   "trends": [
     {
       "keyword_group": "AI 人工智能 ChatGPT DeepSeek 大模型 AIGC 文生图 文生视频 视频生成 可灵 即梦 Sora",
-      "match_count": 20,
+      "match_count": 33,
       "titles": [
+        {
+          "title": "AI股月末连涨两日，美存储与光通信股继续领涨，标普11月仍累跌3%，黄金冲高转跌",
+          "url": "https://wallstreetcn.com/articles/3786985",
+          "source": "华尔街见闻",
+          "ranks": [
+            2,
+            3
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[07时52分 ~ 21时17分]"
+        },
         {
           "title": "“AI股神”投资信引爆硅谷，马斯克：狂妄自大浪费就太可惜了",
           "url": "https://wallstreetcn.com/articles/3786947",
           "source": "华尔街见闻",
           "ranks": [
             1
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "07时52分"
-        },
-        {
-          "title": "AI股月末连涨两日，美存储与光通信股继续领涨，标普11月仍累跌3%，黄金冲高转跌",
-          "url": "https://wallstreetcn.com/articles/3786985",
-          "source": "华尔街见闻",
-          "ranks": [
-            2
           ],
           "is_new": false,
           "appearance_count": 1,
@@ -41,6 +42,17 @@
           "time_info": "07时52分"
         },
         {
+          "title": "我国科学家实现二维量子材料异质结“AI造”",
+          "url": "https://wallstreetcn.com/livenews/3208688",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            3
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "21时17分"
+        },
+        {
           "title": "创业板午后大涨超4%，科创50涨逾5%，物理AI爆发，半导体掀涨停潮，恒科指探底回升涨近1%，AI硬件侧大涨",
           "url": "https://wallstreetcn.com/articles/3786957",
           "source": "华尔街见闻",
@@ -50,6 +62,42 @@
           "is_new": false,
           "appearance_count": 1,
           "time_info": "07时52分"
+        },
+        {
+          "title": "灭霸AI二创带火富兰克林娃娃吧",
+          "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28370554&amp;topic_name=%E7%81%AD%E9%9C%B8AI%E4%BA%8C%E5%88%9B%E5%B8%A6%E7%81%AB%E5%AF%8C%E5%85%B0%E5%85%8B%E6%9E%97%E5%A8%83%E5%A8%83%E5%90%A7",
+          "source": "贴吧",
+          "ranks": [
+            7,
+            11
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[07时52分 ~ 21时17分]"
+        },
+        {
+          "title": "吧友被DeepSeek封禁100年",
+          "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28370551&amp;topic_name=%E5%90%A7%E5%8F%8B%E8%A2%ABDeepSeek%E5%B0%81%E7%A6%81100%E5%B9%B4",
+          "source": "贴吧",
+          "ranks": [
+            10,
+            15
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[07时52分 ~ 21时17分]"
+        },
+        {
+          "title": "吧友反问AI是否懂人味",
+          "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28370365&amp;topic_name=%E5%90%A7%E5%8F%8B%E5%8F%8D%E9%97%AEAI%E6%98%AF%E5%90%A6%E6%87%82%E4%BA%BA%E5%91%B3",
+          "source": "贴吧",
+          "ranks": [
+            26,
+            27
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[07时52分 ~ 21时17分]"
         },
         {
           "title": "AI或已攻破人类密码学基石？马斯克称“有所耳闻”，全球金融与政府加密防线面临大考",
@@ -107,15 +155,15 @@
           "time_info": "07时52分"
         },
         {
-          "title": "灭霸AI二创带火富兰克林娃娃吧",
-          "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28370554&amp;topic_name=%E7%81%AD%E9%9C%B8AI%E4%BA%8C%E5%88%9B%E5%B8%A6%E7%81%AB%E5%AF%8C%E5%85%B0%E5%85%8B%E6%9E%97%E5%A8%83%E5%A8%83%E5%90%A7",
-          "source": "贴吧",
+          "title": "韩国考生为何能大规模AI作弊",
+          "url": "https://search.bilibili.com/all?keyword=%E9%9F%A9%E5%9B%BD%E8%80%83%E7%94%9F%E4%B8%BA%E4%BD%95%E8%83%BD%E5%A4%A7%E8%A7%84%E6%A8%A1AI%E4%BD%9C%E5%BC%8A",
+          "source": "bilibili 热搜",
           "ranks": [
             7
           ],
-          "is_new": false,
+          "is_new": true,
           "appearance_count": 1,
-          "time_info": "07时52分"
+          "time_info": "21时17分"
         },
         {
           "title": "DeepSeek V4.1 Pro 的参数和能力会不会超过 Kimi K3？甚至其它更牛的模型？",
@@ -129,6 +177,28 @@
           "time_info": "07时52分"
         },
         {
+          "title": "AI短剧走红为什么仍在亏本",
+          "url": "https://search.bilibili.com/all?keyword=AI%E7%9F%AD%E5%89%A7%E8%B5%B0%E7%BA%A2%E4%B8%BA%E4%BB%80%E4%B9%88%E4%BB%8D%E5%9C%A8%E4%BA%8F%E6%9C%AC",
+          "source": "bilibili 热搜",
+          "ranks": [
+            8
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "21时17分"
+        },
+        {
+          "title": "大学应有的模样｜AI时代，理工科会“专业消亡”吗？",
+          "url": "https://m.thepaper.cn/newsDetail_forward_34589549",
+          "source": "澎湃新闻",
+          "ranks": [
+            9
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "21时17分"
+        },
+        {
           "title": "现象级破圈AI短剧背后的真相",
           "url": "https://search.bilibili.com/all?keyword=%E7%8E%B0%E8%B1%A1%E7%BA%A7%E7%A0%B4%E5%9C%88AI%E7%9F%AD%E5%89%A7%E8%83%8C%E5%90%8E%E7%9A%84%E7%9C%9F%E7%9B%B8",
           "source": "bilibili 热搜",
@@ -138,6 +208,17 @@
           "is_new": false,
           "appearance_count": 1,
           "time_info": "07时52分"
+        },
+        {
+          "title": "前程无忧《2026企业AI应用概况调查》：近95%企业已引入AI，但深度应用不到三成",
+          "url": "https://wallstreetcn.com/livenews/3208677",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            9
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "21时17分"
         },
         {
           "title": "如何看待刘炽平称腾讯 ai 没有达到预期会降低开支，姚顺雨等 ai 程序员会被裁员 / 降薪吗？",
@@ -151,15 +232,26 @@
           "time_info": "07时52分"
         },
         {
-          "title": "吧友被DeepSeek封禁100年",
-          "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28370551&amp;topic_name=%E5%90%A7%E5%8F%8B%E8%A2%ABDeepSeek%E5%B0%81%E7%A6%81100%E5%B9%B4",
-          "source": "贴吧",
+          "title": "新闻蒸馏器｜两巨头同日提出给AI“踩刹车”：Anthropic推迟训练，OpenAI主张设限",
+          "url": "https://m.thepaper.cn/newsDetail_forward_34597691",
+          "source": "澎湃新闻",
           "ranks": [
             10
           ],
-          "is_new": false,
+          "is_new": true,
           "appearance_count": 1,
-          "time_info": "07时52分"
+          "time_info": "21时17分"
+        },
+        {
+          "title": "DeepSeek开源生产级升腾推理代码：国产算力换挡提速",
+          "url": "https://wallstreetcn.com/livenews/3208674",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            10
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "21时17分"
         },
         {
           "title": "穆迪首席经济学家警告：AI股或迎大幅调整 2030年收入缺口恐达1200亿美元",
@@ -184,6 +276,39 @@
           "time_info": "07时52分"
         },
         {
+          "title": "解读｜从“黎曼猜想被证明”到密码安全的现实风险，AI距离“终极解密”还有多远",
+          "url": "https://m.thepaper.cn/newsDetail_forward_34593285",
+          "source": "澎湃新闻",
+          "ranks": [
+            13
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "21时17分"
+        },
+        {
+          "title": "蔚来李斌：汽车行业将是AI最大的应用产业 蔚来AI Native CBU变革已显成效",
+          "url": "https://wallstreetcn.com/livenews/3208670",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            13
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "21时17分"
+        },
+        {
+          "title": "Deepseek官网正式放出具身智能方向人才岗位",
+          "url": "https://wallstreetcn.com/livenews/3208668",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            14
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "21时17分"
+        },
+        {
           "title": "OpenAI告诫研究人员应规避涉及破解密码学的数学研究",
           "url": "https://flash.jin10.com/detail/20261201071707521800",
           "source": "金十数据",
@@ -193,6 +318,28 @@
           "is_new": false,
           "appearance_count": 1,
           "time_info": "07时52分"
+        },
+        {
+          "title": "“词元、手搓”入选2026年十大流行语：人工智能，已成为时代的语义背景",
+          "url": "https://m.thepaper.cn/newsDetail_forward_34599787",
+          "source": "澎湃新闻",
+          "ranks": [
+            19
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "21时17分"
+        },
+        {
+          "title": "英国首相发言人：英国首相伯纳姆告知内阁，英国必须在人工智能领域保持领导地位。",
+          "url": "https://flash.jin10.com/detail/20261201203736467800",
+          "source": "金十数据",
+          "ranks": [
+            19
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "21时17分"
         },
         {
           "title": "同事戴着能全天录音的 AI 眼镜来开会，你会介意吗？",
@@ -217,15 +364,82 @@
           "time_info": "07时52分"
         },
         {
-          "title": "吧友反问AI是否懂人味",
-          "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28370365&amp;topic_name=%E5%90%A7%E5%8F%8B%E5%8F%8D%E9%97%AEAI%E6%98%AF%E5%90%A6%E6%87%82%E4%BA%BA%E5%91%B3",
-          "source": "贴吧",
+          "title": "HUT 8与前沿人工智能模型开发商签署72亿美元租约，盘前股价上涨8.6%。",
+          "url": "https://wallstreetcn.com/livenews/3208681",
+          "source": "华尔街见闻-快讯",
           "ranks": [
-            26
+            25
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "21时17分"
+        }
+      ]
+    },
+    {
+      "keyword_group": "财税 税务 增值税 个税 汇算清缴 税收优惠",
+      "match_count": 3,
+      "titles": [
+        {
+          "title": "曝奈雪创始人夫妇因离岸信托个税新规，面临 22 亿元潜在补税且资产已无法覆盖，公司否认，具体是咋回事？",
+          "url": "https://www.zhihu.com/question/2110776703450444456",
+          "source": "知乎",
+          "ranks": [
+            12
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "21时17分"
+        },
+        {
+          "title": "明天起，2027年度个税专项附加扣除信息确认启动",
+          "url": "https://m.thepaper.cn/newsDetail_forward_34593201",
+          "source": "澎湃新闻",
+          "ranks": [
+            16
           ],
           "is_new": false,
           "appearance_count": 1,
           "time_info": "07时52分"
+        },
+        {
+          "title": "闲置交易 个税",
+          "url": "https://s.weibo.com/weibo?q=%E9%97%B2%E7%BD%AE%E4%BA%A4%E6%98%93%20%E4%B8%AA%E7%A8%8E&t=31&band_rank=27&Refer=top",
+          "source": "微博",
+          "ranks": [
+            27
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "21时17分"
+        }
+      ]
+    },
+    {
+      "keyword_group": "黄金 珠宝 珍珠 首饰",
+      "match_count": 2,
+      "titles": [
+        {
+          "title": "全球最大黄金ETF--SPDR Gold Trust持仓较上一交易日保持不变，当前持仓量为1027.88吨。",
+          "url": "https://flash.jin10.com/detail/20261201073703409800",
+          "source": "金十数据",
+          "ranks": [
+            3
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "07时52分"
+        },
+        {
+          "title": "黄金反弹无力？空头继续死守3680，多空博弈鹿死谁手？金十研究员Steven正在直播，立即观看>><font class=\"important-text\"></font>",
+          "url": "https://flash.jin10.com/detail/20261201203330246800",
+          "source": "金十数据",
+          "ranks": [
+            24
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "21时17分"
         }
       ]
     },
@@ -267,40 +481,6 @@
           "source": "抖音",
           "ranks": [
             26
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "07时52分"
-        }
-      ]
-    },
-    {
-      "keyword_group": "黄金 珠宝 珍珠 首饰",
-      "match_count": 1,
-      "titles": [
-        {
-          "title": "全球最大黄金ETF--SPDR Gold Trust持仓较上一交易日保持不变，当前持仓量为1027.88吨。",
-          "url": "https://flash.jin10.com/detail/20261201073703409800",
-          "source": "金十数据",
-          "ranks": [
-            3
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "07时52分"
-        }
-      ]
-    },
-    {
-      "keyword_group": "财税 税务 增值税 个税 汇算清缴 税收优惠",
-      "match_count": 1,
-      "titles": [
-        {
-          "title": "明天起，2027年度个税专项附加扣除信息确认启动",
-          "url": "https://m.thepaper.cn/newsDetail_forward_34593201",
-          "source": "澎湃新闻",
-          "ranks": [
-            16
           ],
           "is_new": false,
           "appearance_count": 1,
